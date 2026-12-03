@@ -18,7 +18,7 @@ Alternatively, after creating the repository, ask Codex to upload these prepared
 - Current selected work: IEEE article, verified RSAC blog post, and ScopedAct. This is not a complete publication list.
 - Add a citation_pdf_url meta tag only when a real permitted full-text PDF URL exists.
 - Keep the published DOI citation as the suggested citation when linking a manuscript version.
-- No private email, analytics, external font dependencies, or tracking scripts are included.
+- Optional GA4 tracking is installed with visitor opt-in. Advertising signals are disabled. No private email or external fonts are included.
 
 ## Discoverability
 The site includes descriptive HTML, canonical links, social metadata, Google Scholar citation metadata on the article page, robots.txt, and sitemap.xml. After launch, verify the site in Google Search Console and submit sitemap.xml. Indexing and citations are not guaranteed.
@@ -42,3 +42,8 @@ Run `python3 -m http.server 8000` in this directory and open http://localhost:80
 ## CV publication audit
 Added published ACM Interactions feature, two AWS Security Blog posts, Security Boulevard, DevOps.com, and DZone. Titles, authors and dates checked against publisher pages. AWS IAM policy article uses its March 2026 update date; its original publication date is June 3, 2022. DZone uses the current publisher title.
 ICISS paper excluded: user confirmed accepted but unpublished. ISSA and the two under-review papers excluded. No employment duties, readership statistics, private CV file, judging activity, or future service claims added.
+
+## Research engagement analytics
+Free standard GA4 property; measurement ID G-SYX6L3GQ6V. No paid services or ad integrations. Shared research-analytics.js loads on homepage and nine publication pages. Analytics loads only after opt-in, respects Do Not Track / Global Privacy Control, and can be declined in the footer.
+Events: paper_view, paper_fulltext_click (publisher/DOI/ResearchGate link intent), citation_download (BibTeX click intent, not a confirmed download). URLs sent by the script omit query strings and fragments. GA4 enhanced measurement supplies standard traffic reports. Counts cover consenting visits from installation onward, not historical visitors or actual citations.
+Use GA4 Reports for acquisition and pages; Realtime for a quick check. Register paper_id as an event-scoped custom dimension to compare paper events in explorations.
